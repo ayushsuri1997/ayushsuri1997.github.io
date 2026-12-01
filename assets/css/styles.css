@@ -1306,3 +1306,18 @@ img{
         text-align: center;
     }
 }
+.portfolio__project-art {
+    min-height: 190px;
+    border-radius: .5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .75rem;
+    background: var(--first-color-lighter);
+    color: var(--first-color);
+    font-size: var(--h2-font-size);
+    font-weight: var(--font-semi-bold);
+}
+.portfolio__project-art { background: #151b12; color: #fff; letter-spacing: -.05em; }
+.portfolio__project-art img { width: 56px; height: 56px; }
+.portfolio__project-art strong { color: #dcfa76; }
